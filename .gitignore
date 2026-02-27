@@ -1,0 +1,10 @@
+# Simulation outputs
+sim_build/
+*.vcd
+*.vvp
+*.lxt
+
+# Editor/OS
+*.swp
+*~
+.DS_Store
